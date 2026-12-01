@@ -1,6 +1,6 @@
 {
   "name": "bestony-pi-preset",
-  "version": "0.0.127",
+  "version": "0.0.128",
   "description": "Bestony's personal Pi coding agent preset — skills, extensions, prompts, and themes.",
   "license": "MIT",
   "author": "bestony",
@@ -39,7 +39,7 @@
     "@lanlance/pi-recap": "^0.3.0",
     "@mohndoe/pi-atlas": "^0.2.1",
     "@narumitw/pi-goal": "^0.55.11",
-    "@narumitw/pi-plan-mode": "^0.63.3",
+    "@narumitw/pi-plan-mode": "^0.63.4",
     "@quintinshaw/pi-dynamic-workflows": "^3.15.3",
     "@trevonistrevon/pi-loop": "^0.8.2",
     "fast-uri": "4.2.4",
