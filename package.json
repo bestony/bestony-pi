@@ -1,6 +1,6 @@
 {
   "name": "bestony-pi-preset",
-  "version": "0.0.135",
+  "version": "0.0.136",
   "description": "Bestony's personal Pi coding agent preset — skills, extensions, prompts, and themes.",
   "license": "MIT",
   "author": "bestony",
@@ -35,16 +35,16 @@
     "registry": "https://registry.npmjs.org"
   },
   "dependencies": {
-    "@dietrichgebert/ponytail": "^5.3.3",
+    "@dietrichgebert/ponytail": "^5.4.0",
     "@lanlance/pi-recap": "^0.3.0",
     "@mohndoe/pi-atlas": "^0.2.1",
     "@narumitw/pi-goal": "^0.55.13",
     "@narumitw/pi-plan-mode": "^0.66.0",
-    "@quintinshaw/pi-dynamic-workflows": "^3.15.3",
+    "@quintinshaw/pi-dynamic-workflows": "^3.16.1",
     "@trevonistrevon/pi-loop": "^0.8.4",
     "fast-uri": "4.2.4",
     "ip-address": "10.7.7",
-    "pi-cache-optimizer": "^2.10.12",
+    "pi-cache-optimizer": "^2.10.13",
     "pi-dsml": "^0.0.1",
     "pi-init": "^1.0.0",
     "pi-session-name": "^0.1.7",
